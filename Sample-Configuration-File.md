@@ -1,0 +1,309 @@
+    # DoomBox Configuration File
+#==================================
+# === Basic Settings ===
+#==================================
+world:
+    # World where the box can be summoned
+    name: "world"
+    # Coordinates where to summon the cauldron, representing the box
+    x: 0
+    y: 10
+    z: 0
+#==================================
+# === Basic Mob Settings ===
+#==================================
+mob_settings:
+    glowingMobs: true
+    # Enables the mob randomizer, just give the total number of mobs to summon, the other options are ignored
+    # If disabled, the total mobs will be ignored
+    # For now only true works
+    randomizer: true
+    totalmobs: 30
+    # Custom pre-defined mob summoning
+    # Set a number to zero to disable the mob summoning
+    mobs:
+        # Number of Zombies to summon
+        Zombies: 10
+        # Number of Skeletons to summon
+        Skeletons: 10
+        # Number of Zombie Pigmen to summon
+        Pigmen: 10
+        # Number of Ghasts to Summon
+        Ghasts: 2
+        # Number of Witches to Summon
+        Witches: 5
+        # Number of Creepers to Summon
+        Creepers: 5
+        # Number of Spiders to Summon
+        Spiders: 10
+        # Number of Endermen to Summon
+        Endermen: 2
+        # Number of Blazes to Summon
+        Blazes: 10
+        # Number of Slimes to Summon
+        Slimes: 10
+        # Number of Cave Spiders to Summon
+        CaveSpiders: 10
+        # Number of Magma Cubes to Summon
+        MagmaCubes: 10
+        # Number of Wither Skeletons to Summon
+        WitherSkeletons: 10
+        # Number of Silverfish to Summon
+        SilverFish: 10
+        # Number of Skeleton Stray to Summon
+        Strays: 10
+        # Number of Vexes to Summon
+        Vex: 10
+        # Number of Husks to Summon
+        Husks: 10
+        # Number of Vindicators to Summon
+        Vindicators: 10
+#==================================
+# === Advanced Mob Settings ===
+#==================================
+#----------------------------------
+# Armor Enchantments
+# (Works only with Skeletons, Zombies and Pigmen)
+#----------------------------------
+armor_settings:
+    # Enables the randomizer, so that all armors have enchants from 0 to the set number
+    randomizer: true
+    # Enables sets, so that the mobs will have full gold/diamond/... sets, instead of randomly generated armors
+    sets: true
+    armors:
+        leather:
+            # Gives the level of the protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_all: 4
+            # Gives the level of projectile protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_projectile: 4
+            # Gives the level of the fire protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_fire: 1 
+            # Gives the level of the blast protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_explosions: 1
+        iron:
+            # Gives the level of the protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_all: 4
+            # Gives the level of projectile protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_projectile: 4
+            # Gives the level of the fire protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_fire: 1 
+            # Gives the level of the blast protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_explosions: 1
+        gold:
+            # Gives the level of the protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_all: 4
+            # Gives the level of projectile protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_projectile: 4
+            # Gives the level of the fire protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_fire: 1 
+            # Gives the level of the blast protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_explosions: 1
+        chain:
+            # Gives the level of the protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_all: 4
+            # Gives the level of projectile protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_projectile: 4
+            # Gives the level of the fire protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_fire: 1 
+            # Gives the level of the blast protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_explosions: 1
+        diamond:
+            # Gives the level of the protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_all: 4
+            # Gives the level of projectile protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_projectile: 4
+            # Gives the level of the fire protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_fire: 1 
+            # Gives the level of the blast protection enchantment (from 1 to 4)
+            # Set to 0 to disable
+            protection_explosions: 1
+#----------------------------------
+# Weapon Enchantments
+# (The weapon assigned is always random)
+#----------------------------------
+weapon_settings:
+    #Enables the randomizer, giving each weapon an enchant between 0 and the set number
+    randomizer: true
+    weapons:
+        swords:
+            # Gives the weapon the sharpness enchantment 
+            # Set to 0 to disable
+            sharpness: 5
+            # Gives the weapon the smite enchantment 
+            # Set to 0 to disable
+            smite: 5
+            # Gives the bane of arthropods enchantment 
+            # Set to 0 to disable
+            BOA: 5
+            # Gives the fire aspect enchantment 
+            # Set to 0 to disable
+            fire: 2
+            # Gives the knockback enchantment 
+            # Set to 0 to disable
+            knockback: 2
+        axes:
+            # Gives the weapon the sharpness enchantment 
+            # Set to 0 to disable
+            sharpness: 5
+            # Gives the weapon the smite enchantment 
+            # Set to 0 to disable
+            smite: 5
+            # Gives the bane of arthropods enchantment 
+            # Set to 0 to disable
+            BOA: 5
+            # Gives the fire aspect enchantment 
+            # Set to 0 to disable
+            fire: 2
+            # Gives the knockback enchantment 
+            # Set to 0 to disable
+            knockback: 2
+        hoes:
+            # Gives the weapon the sharpness enchantment 
+            # Set to 0 to disable
+            sharpness: 5
+            # Gives the weapon the smite enchantment 
+            # Set to 0 to disable
+            smite: 5
+            # Gives the bane of arthropods enchantment 
+            # Set to 0 to disable
+            BOA: 5
+            # Gives the fire aspect enchantment 
+            # Set to 0 to disable
+            fire: 2
+            # Gives the knockback enchantment 
+            # Set to 0 to disable
+            knockback: 2
+        picks:
+            # Gives the weapon the sharpness enchantment 
+            # Set to 0 to disable
+            sharpness: 5
+            # Gives the weapon the smite enchantment 
+            # Set to 0 to disable
+            smite: 5
+            # Gives the bane of arthropods enchantment 
+            # Set to 0 to disable
+            BOA: 5
+            # Gives the fire aspect enchantment 
+            # Set to 0 to disable
+            fire: 2
+            # Gives the knockback enchantment 
+            # Set to 0 to disable
+            knockback: 2
+        bows:
+            # Gives the power enchantment 
+            # Set to 0 to disable
+            power: 5
+            # Gives the flame enchantment 
+            # Set to 0 to disable
+            flame: 1
+            # Gives the punch enchantment 
+            punch: 2
+#----------------------------------
+# Mob Effects
+#----------------------------------
+potions:
+    # Gives the mobs the strength potion effect (1 to 255)
+    # Set to 0 to disable
+    increase_damage: 1
+    # Gives the mobs the resistance potion effect (1 to 255)
+    # Set to 0 to disable
+    resistance: 2
+    # Gives the mobs the speed potion effect (1 to 255)
+    # Set to 0 to disable
+    speed: 1
+    # Gives the mobs a health boost potion effect (1 to 255)
+    # Set to 0 to disable
+    health: 0
+#==================================
+# === Broadcast Messages ===
+#==================================
+messages:
+    # Message to broadcast on box summoning
+    # Leave "" to disable the message
+    summon_message: "A DoomBox has been summoned! Run and prepare for the battle against the dark forces!"
+    # Message to broadcast on box opening
+    # Leave "" to disable the message
+    open_message: "The DoomBox has been opened, join the battle and avert the corruption of our reality!"
+    # Message to broadcast on the kill of all the summoned mobs
+    # Leave "" to disable the message
+    end_message: "The Dark Forces are retreating! Our reality is safe... For Now..."
+#==================================
+# === Boss settings ===
+#==================================
+boss:
+    enabled: true
+    mythicmobs: false
+    bosses:
+    - SkeletalKnight
+    - SkeletonKing
+    summonchance: 50
+    name: "General of the Dark Force"
+    health: 4000
+    messages:
+        corrupted_end_message: "The Dark Forces are retreating! Our reality is safe... For Now...&ktext"
+        corrupted_message1: "&cError"
+        corrupted_message2: "&cEr&kr&r&cror"
+        corrupted_message3: "&cEr&krr&r&cor"
+        corrupted_message4: "&ktext&r&cE&ktext&r&cR&ktext&r&cR&ktext&r&cO&ktext&r&cR&ktext"
+        boss_message: "&cThe End is Nigh!!!"
+        end_message: "&aThe General of the Dark Force has been defeated! Congratulations!"
+    effects:
+        # Gives the mob the strength potion effect (1 to 255)
+        # Set to 0 to disable
+        increase_damage: 3
+        # Gives the mob the resistance potion effect (1 to 255)
+        # Set to 0 to disable
+        resistance: 3
+        # Gives the mob the speed potion effect (1 to 255)
+        # Set to 0 to disable
+        speed: 3
+    anti-knockback: true
+    chance: 10
+    weapon:
+        # Gives the weapon the sharpness enchantment
+        # Set to 0 to disable
+        sharpness: 10
+        # Gives the weapon the smite enchantment
+        # Set to 0 to disable
+        smite: 0
+        # Gives the bane of arthropods enchantment
+        # Set to 0 to disable
+        BOA: 0
+        # Gives the fire aspect enchantment
+        # Set to 0 to disable
+        fire: 0
+        # Gives the knockback enchantment
+        # Set to 0 to disable
+        knockback: 0
+    armor:
+        # Gives the level of the protection enchantment (from 1 to 4)
+        # Set to 0 to disable
+        protection_all: 6
+        # Gives the level of projectile protection enchantment (from 1 to 4)
+        # Set to 0 to disable
+        protection_projectile: 0
+        # Gives the level of the fire protection enchantment (from 1 to 4)
+        # Set to 0 to disable
+        protection_fire: 0
+        # Gives the level of the blast protection enchantment (from 1 to 4)
+        # Set to 0 to disable
+        protection_explosions: 0
