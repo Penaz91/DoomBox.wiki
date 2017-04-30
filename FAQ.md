@@ -1,3 +1,7 @@
+### The starting sequence works, particles are displayed, but mobs don't appear!
+
+Check for your world's difficulty level, if you're in peaceful mode or you have any anti-mob spawn regions enabled.
+
 ### The final sequence doesn't start, even if I killed all the mobs!
 
 Please be mindful of some Minecraft/Spigot-related issues, precisely:
