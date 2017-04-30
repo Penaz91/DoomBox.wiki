@@ -87,27 +87,27 @@ If the randomizer is disabled, all enchants will be set to the defined level.
 
 ### Weapons settings
 
-weapon_settings:
-    #Enables the randomizer, giving each weapon an enchant between 0 and the set number
-    randomizer: true
-    weapons:
-        swords:
-            # Gives the weapon the sharpness enchantment 
-            # Set to 0 to disable
-            sharpness: 5
-            # Gives the weapon the smite enchantment 
-            # Set to 0 to disable
-            smite: 5
-            # Gives the bane of arthropods enchantment 
-            # Set to 0 to disable
-            BOA: 5
-            # Gives the fire aspect enchantment 
-            # Set to 0 to disable
-            fire: 2
-            # Gives the knockback enchantment 
-            # Set to 0 to disable
-            knockback: 2
-            # [...]
+    weapon_settings:
+        #Enables the randomizer, giving each weapon an enchant between 0 and the set number
+        randomizer: true
+        weapons:
+            swords:
+                # Gives the weapon the sharpness enchantment 
+                # Set to 0 to disable
+                sharpness: 5
+                # Gives the weapon the smite enchantment 
+                # Set to 0 to disable
+                smite: 5
+                # Gives the bane of arthropods enchantment 
+                # Set to 0 to disable
+                BOA: 5
+                # Gives the fire aspect enchantment 
+                # Set to 0 to disable
+                fire: 2
+                # Gives the knockback enchantment 
+                # Set to 0 to disable
+                knockback: 2
+                # [...]
 
 In the same way as the randomizer worked for enchants in armors, here the **randomizer** option sets each armor piece to a random set of randomly leveled enchantments.
 
