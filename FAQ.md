@@ -1,6 +1,6 @@
 ### The starting sequence works, particles are displayed, but mobs don't appear!
 
-Check for your world's difficulty level, if you're in peaceful mode or you have any anti-mob spawn regions enabled.
+Check for your world's difficulty level, if you're in peaceful mode or you have any anti-mob spawn regions enabled mobs will try to be spawned and will be erased immediately.
 
 ### The final sequence doesn't start, even if I killed all the mobs!
 
